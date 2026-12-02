@@ -1,0 +1,71 @@
+# Self-contained QuiQui file — no GitHub repo needed.
+#
+# Download it, edit the config: and questions: below, and load it on the host
+# page via "From file". A session starts straight from your computer.
+#
+# Images: use external https:// URLs only — a self-contained file has no repo
+# behind it, so repo-relative image paths won't resolve.
+#
+# The four questions below are just a starting point — replace them. To learn
+# what QuiQui can do, run the lesson*.yaml files in this repo.
+
+config:
+  # session_url is the stable participant join address: /join/<session_url>.
+  # Participants can bookmark it — it stays the same for the whole lecture.
+  #
+  # IMPORTANT: change this from "example" to a value that is unmistakably YOURS.
+  # session_url must be unique across everyone using the same QuiQui instance —
+  # a session is identified by this value, not by you, so two people running the
+  # same session_url at once share ONE session and mix each other's votes.
+  # Generic names like "demo" or "python101" collide; prefix with an org or
+  # course abbreviation, e.g. "thn-db-alb" or "ki-zentrum-stats".
+  # (QuiQui warns you if you upload this file while it still says "example".)
+  #
+  # Allowed: letters, digits, hyphen (-), underscore (_), 1–64 chars. No spaces,
+  # slashes, or dots — it becomes part of the join URL and QR code.
+  session_url: cyclodextrins
+  title: "Otázky k přednášce - Podivuhodný svět cyklodextrinů"
+
+questions:
+  - question: "Kde jste se mohli dnes setkat s cyklodextrinem?"
+    type: multiple
+    answers:
+      - "V lécích"
+      - "V kosmetických přípravcích"
+      - "V potravinách"
+    correct:
+       - A
+       - B
+       - C
+    shuffle: true
+
+  - question: "Který cyklodextrin se nejvíce používá?"
+    type: single
+    answers:
+      - "β-cyklodextrin"
+      - "α-cyclodextrin"
+      - "γ-cyclodextrin"
+      - "δ-cyclodextrin"
+    correct: A
+    explanation: "Nejméně rozpustný (snadná izolace), vhodná velikost dutiny pro většinu běžných molekul."
+
+  - question: |
+      Consider the following code:
+
+      ```python
+      def f(n):
+          return n * 2 if n > 0 else n
+
+      print(f(-3))
+      ```
+
+      What does it print?
+    type: single
+    answers:
+      - "-6"
+      - "-3"
+      - "6"
+      - "Error"
+    correct: B
+    explanation: "n = -3 is not > 0, so the else branch returns n unchanged."
+
