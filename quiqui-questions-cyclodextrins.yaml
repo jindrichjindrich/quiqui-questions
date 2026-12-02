@@ -49,23 +49,13 @@ questions:
     correct: A
     explanation: "Nejméně rozpustný (snadná izolace), vhodná velikost dutiny pro většinu běžných molekul."
 
-  - question: |
-      Consider the following code:
-
-      ```python
-      def f(n):
-          return n * 2 if n > 0 else n
-
-      print(f(-3))
-      ```
-
-      What does it print?
-    type: single
+  - question: "Které strukturní rysy způsobují lipofilitu dutiny cyklodextrinu?"
+    type: multiple
     answers:
-      - "-6"
-      - "-3"
-      - "6"
-      - "Error"
-    correct: B
-    explanation: "n = -3 is not > 0, so the else branch returns n unchanged."
+      - "Hydroxylové skupiny"
+      - "H-3 a H-5 vodíky"
+      - "'Etherové' (acetálové) kyslíkové atomy"
+      - "H-1 vodíky"
+    correct: [B, D]
+    explanation: "Do dutiny směřující lipofilní skupiny."
 
