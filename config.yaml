@@ -10,7 +10,7 @@
 # Allowed characters: letters, digits, hyphen (-) and underscore (_), 1–64 characters.
 # No spaces, slashes, or dots — session_url becomes part of the join URL and QR code,
 # so an invalid value is rejected when you pull the repo (and would break the projector QR).
-session_url: cyclodextrins
+session_url: quizes
 
 # Optional: a shortlink participants can type instead of the long /join/ URL.
 # Point it at <your-quiqui-host>/join/<session_url> yourself — QuiQui only displays
@@ -30,4 +30,4 @@ reveal_explanation: false
 
 # Display name shown in the header and browser tab as "QuiQui: <title>"
 # Appears on both host and participant views.
-title: Otázky k přednášce "Podivuhodný svět cyklodextrinů"
+title: Otázky k přednáškám
