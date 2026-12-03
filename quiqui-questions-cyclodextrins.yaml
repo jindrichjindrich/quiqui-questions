@@ -75,7 +75,7 @@ questions:
       - "Inkluzní komplexací se mění vlastnosti pouze inkludované látky"
       - "Inkluzní komplexací se mění vlastnosti hosta i hostitele"
       - "Vznikají a zanikají během zlomků sekundy"
-    corect: [B, D, E]  
+    correct: [B, D, E]  
     
   - question: "V jakém prostředí vznikají nejsilnější inkluzní komplexy CD?"
     type: single
