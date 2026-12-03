@@ -42,11 +42,11 @@ questions:
   - question: "Který cyklodextrin se nejvíce používá?"
     type: single
     answers:
-      - "β-cyklodextrin"
+      - "δ-cyclodextrin"
       - "α-cyclodextrin"
       - "γ-cyclodextrin"
-      - "δ-cyclodextrin"
-    correct: A
+      - "β-cyklodextrin"
+    correct: D
     explanation: "Nejméně rozpustný (snadná izolace), vhodná velikost dutiny pro většinu běžných molekul."
 
   - question: "Které strukturní rysy způsobují lipofilitu dutiny cyklodextrinu?"
@@ -56,6 +56,49 @@ questions:
       - "H-3 a H-5 vodíky"
       - "'Etherové' (acetálové) kyslíkové atomy"
       - "H-1 vodíky"
-    correct: [B, D]
+    correct: [B, C]
     explanation: "Do dutiny směřující lipofilní skupiny."
 
+  - question: "V jakém pořadí stoupá rozpustnost cyklodextrinů?"
+    type: single
+    answers:
+      - "α-CD < β-CD < γ-CD"
+      - "γ-CD < α-CD < β-CD"
+      - "β-CD < α-CD < γ-CD"
+    correct: C
+    
+  - question: "Co je pravda pro běžné inkluzní komplexy?"
+    type: multiple
+    answers:
+      - "Tvoří je dvě kovalentně vázáné komponenty"
+      - "Jde o nekovalentní interakci více komponent"
+      - "Inkluzní komplexací se mění vlastnosti pouze inkludované látky"
+      - "Inkluzní komplexací se mění vlastnosti hosta i hostitele"
+      - "Vznikají a zanikají během zlomků sekundy"
+    corect: [B, D, E]  
+    
+  - question: "V jakém prostředí vznikají nejsilnější inkluzní komplexy CD?"
+    type: single
+    answers:
+      - "Ve vodě"
+      - "V organických rozpouštědlech"
+      - "V pevném stavu"
+    correct: A
+    
+  - question: "Jaké byly hlavní brzdy pomalého rozvoje aplikací CD?"
+    type: multiple
+    answers:
+      - "Vysoká cena"
+      - "Obavy z toxicity"
+      - "Nepřesvědčivá účinnost"
+    correct: [A, B]
+    
+  - question: "Jaký je doporučovaný systematický název pro α-cyklodextrin?"
+    type: single
+    answers:
+      - pentaosan
+      - cyclomaltohexaosa
+      - α-tetraamylosa
+      - cellulosine
+    correct: B
+ 
